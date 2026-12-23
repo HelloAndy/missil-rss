@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>sv</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:36:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:31:09 +0000</lastBuildDate>
+    <item>
+      <title>Deadpool-skaparen Rob Liefeld hyllar Avengers: Doomsday</title>
+      <link>https://missil.se/nyheter/deadpool-skaparen-rob-liefeld-hyllar-avengers-doomsday/</link>
+      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/12/thor-captain-3840x2160-28134-768x466.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Rob Liefeld verkar ha hittat tillbaka till Marvel. Serietecknaren, som är en av skaparna bakom Deadpool, är nämligen fullkomligt lyrisk över...&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://missil.se/nyheter/deadpool-skaparen-rob-liefeld-hyllar-avengers-doomsday/</guid>
+      <enclosure url="https://missil.se/wp-content/uploads/2026/12/thor-captain-3840x2160-28134-768x466.webp" length="0" type="image/webp"/>
+    </item>
+    <item>
+      <title>Clint Eastwood är död</title>
+      <link>https://missil.se/nyheter/clint-eastwood-ar-dod/</link>
+      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/12/Skarmavbild-2026-12-23-kl.-08.38.38-768x563.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Filmlegendaren Clint Eastwood är död, skriver The New York Times. Den ikoniska skådespelaren och regissören avled i sitt hem igår, tisdag, av...&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://missil.se/nyheter/clint-eastwood-ar-dod/</guid>
+      <enclosure url="https://missil.se/wp-content/uploads/2026/12/Skarmavbild-2026-12-23-kl.-08.38.38-768x563.webp" length="0" type="image/webp"/>
+    </item>
     <item>
       <title>Lucka 23 / Vinn Turtle Beach Stealth Flip</title>
       <link>https://missil.se/nyheter/lucka-23-vinn-turtle-beach-stealth-flip/</link>
@@ -330,20 +344,6 @@
       <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/12/mike-768x520.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Det har diskuterats huruvida storyn i GTA VI är bättre än den i GTA V och det råder delade meningar om saken, som det ju ofta gör. Nu har Ned Luke...&lt;/p&gt;</description>
       <guid isPermaLink="false">https://missil.se/nyheter/gta-v-skadisen-tycker-att-gta-vi-har-en-battre-story-an-femman/</guid>
       <enclosure url="https://missil.se/wp-content/uploads/2026/12/mike-768x520.webp" length="0" type="image/webp"/>
-    </item>
-    <item>
-      <title>IO Interactive: ”007: First Light utvecklades helt utan hjälp av AI”</title>
-      <link>https://missil.se/nyheter/io-interactive-007-first-light-utvecklades-helt-utan-hjalp-av-ai/</link>
-      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/09/signal-2026-09-16-22-57-37-585-768x485.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Användandet av AI tycks onekligen dela både spelare och utvecklare, där vissa hyllar det som ett bra verktyg i utvecklingen och andra undviker det...&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://missil.se/nyheter/io-interactive-007-first-light-utvecklades-helt-utan-hjalp-av-ai/</guid>
-      <enclosure url="https://missil.se/wp-content/uploads/2026/09/signal-2026-09-16-22-57-37-585-768x485.webp" length="0" type="image/webp"/>
-    </item>
-    <item>
-      <title>Microsoft och Skydance gör Halo-film</title>
-      <link>https://missil.se/nyheter/microsoft-och-skydance-gor-halo-film/</link>
-      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/12/halo-2-768x531.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Att Paramounts TV-adaption av Bungies ikoniska scifi-universum lades ned är väl såhär i efterhand kanske inte så konstigt. Det allra första Master...&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://missil.se/nyheter/microsoft-och-skydance-gor-halo-film/</guid>
-      <enclosure url="https://missil.se/wp-content/uploads/2026/12/halo-2-768x531.webp" length="0" type="image/webp"/>
     </item>
   </channel>
 </rss>
