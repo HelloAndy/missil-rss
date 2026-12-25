@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>sv</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:28:18 +0000</lastBuildDate>
+    <item>
+      <title>Lägg din röst på Årets spel 2026</title>
+      <link>https://missil.se/nyheter/lagg-din-rost-pa-arets-spel-2026/</link>
+      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/12/lichtn.jpg" alt=""&gt;&lt;/p&gt;&lt;p&gt;Vår lista är sen länge klar. Alla våra sju kategorier är korade, skrivna, publicerade och du har kanske även hört oss utveckla våra resonemang i...&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://missil.se/nyheter/lagg-din-rost-pa-arets-spel-2026/</guid>
+      <enclosure url="https://missil.se/wp-content/uploads/2026/12/lichtn.jpg" length="0" type="image/jpeg"/>
+    </item>
     <item>
       <title>Tom Holland uppges återvända som Spider-Man i Avengers: Secret Wars</title>
       <link>https://missil.se/nyheter/tom-holland-uppges-atervanda-som-spider-man-i-avengers-secret-wars/</link>
@@ -337,13 +344,6 @@
       <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/11/vad-heter-gta-vi-karaktaren-10-768x432.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;När Rockstar inte behagar släppa GTA VI till PC tar delar av spelcommunityt saken i egna händer. Något som föga förvånande inte uppskattas av...&lt;/p&gt;</description>
       <guid isPermaLink="false">https://missil.se/nyheter/take-two-trappar-upp-kriget-mot-inofficiella-pc-versioner-av-gta-vi/</guid>
       <enclosure url="https://missil.se/wp-content/uploads/2026/11/vad-heter-gta-vi-karaktaren-10-768x432.webp" length="0" type="image/webp"/>
-    </item>
-    <item>
-      <title>Epic plockar bort Palworld – ger samtliga köpare pengarna tillbaka</title>
-      <link>https://missil.se/nyheter/epic-plockar-bort-palworld-ger-samtliga-kopare-pengarna-tillbaka/</link>
-      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/12/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080-768x432.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Palworld (eller ”Pokémon With Guns”, som det brukar heta i folkmun) har sedan early access-lanseringen i början av 2024 blivit en enorm...&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://missil.se/nyheter/epic-plockar-bort-palworld-ger-samtliga-kopare-pengarna-tillbaka/</guid>
-      <enclosure url="https://missil.se/wp-content/uploads/2026/12/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080-768x432.webp" length="0" type="image/webp"/>
     </item>
   </channel>
 </rss>
