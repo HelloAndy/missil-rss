@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>sv</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:36:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:22:36 +0000</lastBuildDate>
+    <item>
+      <title>Glenn Theft Auto – nu har Göteborg fått sitt eget GTA</title>
+      <link>https://missil.se/nyheter/glenn-theft-auto-nu-har-goteborg-fatt-sitt-eget-gta/</link>
+      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/12/679225_1280-768x360.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Medan resten av världen går och väntar på nästa stora äventyr från Rockstar har Göteborg fått en alldeles egen variant. GbgTA är en interaktiv...&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://missil.se/nyheter/glenn-theft-auto-nu-har-goteborg-fatt-sitt-eget-gta/</guid>
+      <enclosure url="https://missil.se/wp-content/uploads/2026/12/679225_1280-768x360.webp" length="0" type="image/webp"/>
+    </item>
     <item>
       <title>Lägg din röst på Årets spel 2026</title>
       <link>https://missil.se/nyheter/lagg-din-rost-pa-arets-spel-2026/</link>
@@ -337,13 +344,6 @@
       <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/10/spidermans-2-ass-disc-768x530.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;1:a januari 2028, markerar alltså datumet då Sony lovat att de kommer att sluta producera fysiska spelskivor. Något som fått många tusentals spelare...&lt;/p&gt;</description>
       <guid isPermaLink="false">https://missil.se/nyheter/sony-raderar-tweet-om-fysiska-spel-efter-att-fansen-uttryckt-ilska/</guid>
       <enclosure url="https://missil.se/wp-content/uploads/2026/10/spidermans-2-ass-disc-768x530.webp" length="0" type="image/webp"/>
-    </item>
-    <item>
-      <title>Take-Two trappar upp kriget mot inofficiella PC-versioner av GTA VI</title>
-      <link>https://missil.se/nyheter/take-two-trappar-upp-kriget-mot-inofficiella-pc-versioner-av-gta-vi/</link>
-      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/11/vad-heter-gta-vi-karaktaren-10-768x432.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;När Rockstar inte behagar släppa GTA VI till PC tar delar av spelcommunityt saken i egna händer. Något som föga förvånande inte uppskattas av...&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://missil.se/nyheter/take-two-trappar-upp-kriget-mot-inofficiella-pc-versioner-av-gta-vi/</guid>
-      <enclosure url="https://missil.se/wp-content/uploads/2026/11/vad-heter-gta-vi-karaktaren-10-768x432.webp" length="0" type="image/webp"/>
     </item>
   </channel>
 </rss>
