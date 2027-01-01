@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>sv</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:50:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:37:58 +0000</lastBuildDate>
+    <item>
+      <title>Kingdom Come-producenten utvecklar ett rollspel med hjälp av AI</title>
+      <link>https://missil.se/nyheter/kingdom-come-regissoren-bygger-ett-oppet-rollspel-ensam-med-ai/</link>
+      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2027/01/kingdom-come-deliverance-2-royal-edition-official-launch-tra_vy46-768x432.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Daniel Vávra, regissör för Kingdom Come: Deliverance II (och Mafia och Mafia II), har börjat bygga en egen prototyp på ett öppet rollspel i Unreal...&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://missil.se/nyheter/kingdom-come-regissoren-bygger-ett-oppet-rollspel-ensam-med-ai/</guid>
+      <enclosure url="https://missil.se/wp-content/uploads/2027/01/kingdom-come-deliverance-2-royal-edition-official-launch-tra_vy46-768x432.webp" length="0" type="image/webp"/>
+    </item>
     <item>
       <title>MISSIL Podcast: Hetast 2027</title>
       <link>https://missil.se/nyheter/missil-podcast-hetast-2027/</link>
@@ -337,13 +344,6 @@
       <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/10/e54dbf8fa5eaf9d3939b29a1b70d06c821c2b293-768x432.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Sony har uppdaterat Playstations integritetspolicy och ger sig själva rätt att använda spelarnas personuppgifter för att utveckla och träna...&lt;/p&gt;</description>
       <guid isPermaLink="false">https://missil.se/nyheter/sony-firar-in-det-nya-aret-med-dina-personuppgifter/</guid>
       <enclosure url="https://missil.se/wp-content/uploads/2026/10/e54dbf8fa5eaf9d3939b29a1b70d06c821c2b293-768x432.webp" length="0" type="image/webp"/>
-    </item>
-    <item>
-      <title>Akutläkare kräver att Rockstar fredar sjukhusen i GTA VI</title>
-      <link>https://missil.se/nyheter/akutlakare-kraver-att-rockstar-fredar-sjukhusen-i-gta-vi/</link>
-      <description>&lt;p&gt;&lt;img src="https://missil.se/wp-content/uploads/2026/09/Jason_and_Lucia_08-768x432.webp" alt=""&gt;&lt;/p&gt;&lt;p&gt;Rockstar har återigen hamnat i blåsväder. Den här gången är det American College of Emergency Physicians (ACEP), en amerikansk organisation som...&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://missil.se/nyheter/akutlakare-kraver-att-rockstar-fredar-sjukhusen-i-gta-vi/</guid>
-      <enclosure url="https://missil.se/wp-content/uploads/2026/09/Jason_and_Lucia_08-768x432.webp" length="0" type="image/webp"/>
     </item>
   </channel>
 </rss>
